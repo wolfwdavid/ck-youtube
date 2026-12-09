@@ -1,0 +1,15 @@
+{
+	"slug": "youtube",
+	"name": "YouTube",
+	"version": "1.0.0",
+	"blurb": "Planning notes for a YouTube channel: video descriptions for live performance uploads, pinned comments and open-mic venue notes.",
+	"repo": "wolfwdavid/ck-youtube",
+	"live": "https://wolfwdavid.github.io/ck-youtube/",
+	"data": {
+		"kind": "collection",
+		"notes": 6,
+		"images": 0,
+		"documents": 0,
+		"media": 0
+	}
+}
